@@ -924,6 +924,36 @@ PARTNERS=[
   "beschrijving": "Triltechniek levert trilmotoren, trilapparaten en onderdelen voor industriële toepassingen, waaronder trillingsdempers die voorkomen dat trillingen worden doorgegeven aan vloer en constructie.",
   "url": "https://triltechniek.eu/producten/aandrijvingen-en-complete-trilapparaten/trillingsdempers/",
   "anchor": "trillingsdempers"
+ },
+ {
+  "naam": "Specialist WordPress",
+  "beschrijving": "Specialist WordPress bouwt en onderhoudt WordPress-websites, onder meer voor zzp'ers.",
+  "url": "https://specialistwordpress.nl/voor/zzp",
+  "anchor": "wordpress voor zzp"
+ },
+ {
+  "naam": "WordPress Site Laten Maken",
+  "beschrijving": "WordPress Site Laten Maken bouwt WordPress-websites en verhuist bestaande sites.",
+  "url": "https://wordpresssitelatenmaken.nl/wordpress-website-verhuizen/",
+  "anchor": "WordPress Website Verhuizen"
+ },
+ {
+  "naam": "Expert WordPress",
+  "beschrijving": "Expert WordPress bouwt WordPress-websites en webshops.",
+  "url": "https://expertwordpress.nl/",
+  "anchor": "WordPress expert"
+ },
+ {
+  "naam": "IYFM",
+  "beschrijving": "IYFM maakt websites voor belastingadviseurs en andere beroepsgroepen.",
+  "url": "https://iyfm.nl/website-belastingadviseur",
+  "anchor": "Website voor belastingadviseurs"
+ },
+ {
+  "naam": "In Your Face Media",
+  "beschrijving": "In Your Face Media maakt websites voor bedrijven in onder meer Soest.",
+  "url": "https://inyourfacemedia.nl/website-laten-maken/soest/",
+  "anchor": "Website laten maken Soest"
  }
 ]
 
