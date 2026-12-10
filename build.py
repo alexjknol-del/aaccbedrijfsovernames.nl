@@ -954,6 +954,12 @@ PARTNERS=[
   "beschrijving": "In Your Face Media maakt websites voor bedrijven in onder meer Soest.",
   "url": "https://inyourfacemedia.nl/website-laten-maken/soest/",
   "anchor": "Website laten maken Soest"
+ },
+ {
+  "naam": "Goed Verlonen",
+  "beschrijving": "Goed Verlonen verzorgt de salarisadministratie voor mkb-bedrijven, online en met vaste contactpersoon.",
+  "url": "https://www.goedverlonen.nl/salarisadministratie-mkb/",
+  "anchor": "online salarisadministratie mkb"
  }
 ]
 
